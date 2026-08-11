@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About Us | East Oil</title>
+<style>
+@font-face{font-family:'Dubai';font-style:normal;font-weight:300;font-display:swap;src:local('Dubai Light'),url('assets/fonts/DubaiW23-Light.woff2') format('woff2'),url('assets/fonts/DubaiW23-Light.ttf') format('truetype')}
+@font-face{font-family:'Dubai';font-style:normal;font-weight:400;font-display:swap;src:local('Dubai'),local('Dubai Regular'),url('assets/fonts/DubaiW23-Regular.woff2') format('woff2'),url('assets/fonts/DubaiW23-Regular.ttf') format('truetype')}
+@font-face{font-family:'Dubai';font-style:normal;font-weight:500;font-display:swap;src:local('Dubai Medium'),url('assets/fonts/DubaiW23-Medium.woff2') format('woff2'),url('assets/fonts/DubaiW23-Medium.ttf') format('truetype')}
+@font-face{font-family:'Dubai';font-style:normal;font-weight:700;font-display:swap;src:local('Dubai Bold'),url('assets/fonts/DubaiW23-Bold.woff2') format('woff2'),url('assets/fonts/DubaiW23-Bold.ttf') format('truetype')}
+:root{--blue:#0877b7;--navy:#0d2433;--ink:#17242d;--muted:#61707a;--soft:#f3f6f7;--line:#dce5e8;--accent-light:#7fc4e8;--font:'Dubai',"Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font-family:var(--font);background:#fff}
+.wrap{width:min(1320px,calc(100% - 48px));margin:auto}.eyebrow{font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--blue)}
+h1,h2,h3{font-family:var(--font);margin:0;line-height:1}h2{font-size:44px}.muted{color:var(--muted);line-height:1.6}
+
+/* ===== shared header/footer (same as home page) ===== */
+.top{height:34px;background:#f7f8f8;border-bottom:1px solid #e7ecee;color:#52616b;font-size:12px;font-weight:700}.top .wrap{display:flex;align-items:center;justify-content:space-between;height:100%}.utility-links{display:flex;height:100%;align-items:center;gap:24px}.utility-links a{display:flex;height:100%;align-items:center;color:#52616b;text-decoration:none}.utility-links a.active{box-shadow:inset 0 -2px var(--ink)}.country-pill{display:inline-flex;min-height:26px;align-items:center;gap:7px;border-radius:999px;background:var(--blue);color:#fff;padding:0 14px;text-decoration:none}
+header{height:90px;border-bottom:1px solid var(--line);background:rgba(255,255,255,.98);position:relative;z-index:20}header .wrap{height:100%;display:flex;align-items:center}
+.logo{display:block;width:152px;margin-right:clamp(34px,4.5vw,70px)}.logo img{display:block;width:100%}
+nav{display:flex;gap:clamp(20px,2.4vw,39px);font-size:14px;font-weight:700;flex:1;height:100%;align-items:center}nav a{position:relative;display:flex;height:100%;align-items:center;color:#34444e;text-decoration:none;text-transform:uppercase}nav a:after{content:"";position:absolute;left:0;right:0;bottom:23px;height:3px;background:var(--blue);opacity:0;transform:scaleX(.5);transition:.18s ease}nav a:hover:after,nav a.active:after{opacity:1;transform:scaleX(1)}.header-tools{display:flex;align-items:center;gap:22px}.search-button{display:grid;width:42px;height:42px;place-items:center;border:0;background:transparent;cursor:pointer}.search-glyph{position:relative;display:block;width:23px;height:23px;border:3px solid #687985;border-radius:50%}.search-glyph:after{content:"";position:absolute;right:-8px;bottom:-5px;width:10px;height:3px;border-radius:2px;background:#687985;transform:rotate(48deg)}.social-links{display:flex;align-items:center;gap:14px}.social-links a{display:grid;width:21px;height:28px;place-items:center;color:var(--blue);text-decoration:none}.social-links a:hover{opacity:.72}.social-links svg{display:block;width:18px;height:18px;fill:currentColor}.social-links .facebook svg{width:10px;height:19px}.social-links .instagram{color:var(--blue)}.social-links .instagram svg{width:19px;height:19px}.social-links .linkedin svg{width:18px;height:18px}.header-cta,.btn{display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 24px;background:var(--blue);color:#fff;text-decoration:none;font-size:14px;font-weight:700;border-radius:5px}.btn.secondary{background:#fff;color:var(--navy);border:1px solid #cdd8dc}
+footer{background:#0a1e2b;color:#fff;padding:58px 0 24px}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:60px}.footer-brand{min-width:0}.footer-logo{display:inline-flex!important;width:184px;height:62px;padding:0;align-items:center;justify-content:flex-start;background:transparent;overflow:hidden}.footer-logo img{display:block!important;width:100%;height:auto;opacity:1;visibility:visible}.footer-grid h4{margin:0 0 16px}.footer-grid a,.footer-grid p{display:block;color:#9fb0ba;text-decoration:none;font-size:13px;line-height:2}.copyright{border-top:1px solid #263c49;margin-top:42px;padding-top:20px;color:#81949f;font-size:11px;display:flex;justify-content:space-between}.mobile-menu,.mobile-nav{display:none}.scroll-indicator{display:none}
+
+/* ===== page-specific: about hero (reuses industries hero pattern) ===== */
+.ind-hero{position:relative;overflow:hidden;min-height:360px;display:flex;flex-direction:column;justify-content:flex-end;background:#0b2231}
+.ind-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+.ind-hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(6,24,36,.92),rgba(6,24,36,.55) 60%,rgba(6,24,36,.25))}
+.ind-hero .wrap{position:relative;z-index:2;padding:64px 0 44px;color:#fff}
+.breadcrumb{display:flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;color:#cfe0e8;margin-bottom:18px}
+.breadcrumb a{color:#cfe0e8;text-decoration:none}.breadcrumb a:hover{color:#fff}.breadcrumb span{color:#7fc4e8}
+.ind-hero h1{font-size:clamp(34px,4.2vw,52px);line-height:1.05;margin-bottom:16px;color:#fff;max-width:760px}
+.ind-hero p{max-width:640px;font-size:16px;line-height:1.6;color:#e3edf1;margin:0}
+
+/* intro row w/ stats */
+.ind-intro{padding:64px 0 10px}
+.ind-intro-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:60px;align-items:start}
+.ind-intro h2{font-size:36px;line-height:1.12;margin-bottom:18px}
+.ind-intro-stats{display:grid;gap:22px}
+.ind-intro-stats div{border-left:3px solid var(--blue);padding-left:16px}
+.ind-intro-stats strong{display:block;font-size:26px;color:var(--navy);margin-bottom:2px}
+.ind-intro-stats span{font-size:13px;color:var(--muted)}
+
+/* story split band (reuses case-band pattern) */
+.case-band{padding:90px 0}
+.case-card{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 16px 40px rgba(13,36,51,.08)}
+.case-media{position:relative;min-height:340px}
+.case-media img{width:100%;height:100%;object-fit:cover;display:block;position:absolute;inset:0}
+.case-copy{padding:44px 46px;display:flex;flex-direction:column;justify-content:center}
+.case-copy .eyebrow{margin-bottom:14px}
+.case-copy h2{font-size:30px;line-height:1.15;margin-bottom:14px}
+.case-copy p{margin:0 0 16px;color:var(--muted);font-size:14.5px;line-height:1.6}
+.case-card.rev .case-media{order:2}.case-card.rev .case-copy{order:1}
+
+/* values / why grid */
+.why{background:var(--soft);padding:80px 0}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:38px}
+.why-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:28px 24px}
+.why-icon{display:grid;width:46px;height:46px;place-items:center;border-radius:10px;background:rgba(8,119,183,.1);color:var(--blue);margin-bottom:18px}
+.why-icon svg{width:22px;height:22px}
+.why-card h3{font-size:17px;margin-bottom:8px}
+.why-card p{margin:0;font-size:13px;color:var(--muted);line-height:1.55}
+
+/* capability tile grid (reuses ind-tile pattern) */
+.ind-grid-section{padding:70px 0 90px}
+.ind-full-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.ind-tile{position:relative;height:260px;border-radius:12px;overflow:hidden;text-decoration:none;display:block;background:#132633;box-shadow:0 10px 26px rgba(13,36,51,.08)}
+.ind-tile img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.ind-tile:hover img{transform:scale(1.05)}
+.ind-tile:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,21,31,.92),rgba(5,21,31,0) 60%)}
+.ind-tile-copy{position:absolute;z-index:2;left:20px;right:20px;bottom:18px;color:#fff}
+.ind-tile-copy h3{font-size:19px;margin-bottom:6px}
+.ind-tile-copy p{margin:0;font-size:12.5px;color:#d7e1e6;line-height:1.45}
+
+/* cta band */
+.quote{background:linear-gradient(120deg,#0877b7,#0a5b8a);padding:54px 0;color:#fff}.quote .wrap{display:flex;align-items:center;justify-content:space-between}.quote h2{font-size:34px}.quote p{margin:9px 0 0;color:#dcebf3}.quote .btn{background:#fff;color:var(--blue)}
+
+@media(max-width:1080px){
+.ind-full-grid{grid-template-columns:repeat(2,1fr)}
+.why-grid{grid-template-columns:repeat(2,1fr)}
+.ind-intro-grid{grid-template-columns:1fr}
+.case-card,.case-card.rev{grid-template-columns:1fr}
+.case-card.rev .case-media,.case-card.rev .case-copy{order:0}
+}
+@media(max-width:760px){
+body{overflow-x:hidden}.wrap{width:calc(100% - 32px)}.top{display:none}header{height:70px}.logo{width:132px;margin-right:auto}header nav,.header-tools{display:none}
+.ind-hero{min-height:300px}.ind-hero .wrap{padding:44px 0 30px}.ind-hero h1{font-size:30px}
+.ind-intro{padding:44px 0 6px}.ind-intro-grid{grid-template-columns:1fr;gap:30px}.ind-intro h2{font-size:27px}
+.ind-grid-section{padding:44px 0 60px}.ind-full-grid{grid-template-columns:1fr 1fr;gap:12px}.ind-tile{height:200px}
+.why{padding:56px 0}.why-grid{grid-template-columns:1fr}
+.case-band{padding:56px 0}.case-media{min-height:220px}.case-copy{padding:30px 24px}
+.quote{padding:40px 0}.quote .wrap{display:block}.quote h2{font-size:28px}.quote .btn{margin-top:20px;width:100%}
+.footer-grid{display:block}.footer-grid>div{padding:16px 0;border-bottom:1px solid #263c49}.footer-grid a{display:none}
+}
+</style>
+</head>
+<body>
+
+<div class="top"><div class="wrap"><div class="utility-links"><a href="index.html">Business</a><a href="#">Customer</a><a class="active" href="about.html">About Us</a></div><a class="country-pill" href="#"><span aria-hidden="true">🇸🇬</span> Singapore</a></div></div>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html"><img src="assets/logo.png" alt="East Oil"></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="industries.html">Industries</a>
+      <a href="index.html#products">Products</a>
+      <a href="index.html#quote">Inquiry</a>
+      <a class="active" href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+    <div class="header-tools">
+      <button class="search-button" aria-label="Search"><span class="search-glyph"></span></button>
+      <div class="social-links" aria-label="Social media">
+        <a class="facebook" href="#" aria-label="Facebook"><svg viewBox="0 0 320 512" aria-hidden="true"><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06H297V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"/></svg></a>
+        <a class="instagram" href="#" aria-label="Instagram"><svg viewBox="0 0 448 512" aria-hidden="true"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1S3.3 127.5 1.5 163.4c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg></a>
+        <a class="linkedin" href="#" aria-label="LinkedIn"><svg viewBox="0 0 448 512" aria-hidden="true"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8A53.79 53.79 0 0 1 107.58 53.8c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg></a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="ind-hero">
+    <img src="assets/ind-hero.jpg" alt="East Oil operations">
+    <div class="wrap">
+      <div class="breadcrumb"><a href="index.html">Home</a><span>/</span>About Us</div>
+      <div class="eyebrow" style="color:#7fc4e8">About East Oil</div>
+      <h1>Engineering trust into every drop we supply.</h1>
+      <p>For nearly two decades, East Oil has formulated and supplied performance lubricants that keep equipment running across the industries that keep economies moving.</p>
+    </div>
+  </section>
+
+  <section class="ind-intro">
+    <div class="wrap ind-intro-grid">
+      <div>
+        <div class="eyebrow">Who we are</div>
+        <h2>A lubricants partner built on decades of hands-on field experience.</h2>
+        <p class="muted">East Oil was founded on a simple premise: equipment lasts longer and performs better when the lubricant is matched to the real conditions it works in, not just a spec sheet. That principle still shapes every product we formulate and every recommendation our specialists make, from a single workshop to a nationwide fleet.</p>
+      </div>
+      <div class="ind-intro-stats">
+        <div><strong>19+ Years</strong><span>Supporting industrial and fleet operators</span></div>
+        <div><strong>8 Sectors</strong><span>From fleet transport to power generation</span></div>
+        <div><strong>Regional Network</strong><span>Distribution partners across the region</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-band">
+    <div class="wrap">
+      <div class="case-card">
+        <div class="case-media"><img src="assets/ind-manufacturing.jpg" alt="East Oil blending and manufacturing"></div>
+        <div class="case-copy">
+          <div class="eyebrow">Our story</div>
+          <h2>From a single blending line to a full-line lubricants supplier.</h2>
+          <p>East Oil began by supplying a small group of fleet operators who needed lubricants that could handle punishing routes and long duty cycles. Word travelled, and so did our product range, growing to cover engine oils, hydraulic fluids, gear oils and greases engineered for heavy-duty, continuous-use applications.</p>
+          <p>Today, our formulations are trusted across construction sites, mines, manufacturing plants, marine operations and power facilities, backed by the same technical, hands-on approach we started with.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="why">
+    <div class="wrap">
+      <div class="eyebrow">What drives us</div>
+      <h2>The values behind every product we ship.</h2>
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 3 7v6c0 5 4 9 9 9s9-4 9-9V7z"/></svg></div>
+          <h3>Safety first</h3>
+          <p>Every formulation is developed and handled with the safety of equipment and operators as the non-negotiable baseline.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></div>
+          <h3>Engineering precision</h3>
+          <p>Viscosity, additive packages and service categories are matched to real operating conditions, not just the manual.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+          <h3>Reliable supply</h3>
+          <p>A distribution network built so operations that can't afford downtime never have to wait long for product.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19h16M4 15h10M4 11h16M4 7h10"/></svg></div>
+          <h3>Straight answers</h3>
+          <p>Full technical documentation and specialists who give direct, practical guidance, not sales scripts.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ind-grid-section">
+    <div class="wrap">
+      <div class="eyebrow">Where we add value</div>
+      <h2 style="margin-bottom:34px">Industry expertise, built one operation at a time.</h2>
+      <div class="ind-full-grid">
+
+        <div class="ind-tile">
+          <img src="assets/ind-manufacturing.jpg" alt="Manufacturing and blending">
+          <div class="ind-tile-copy"><h3>Blending &amp; Manufacturing</h3><p>Formulated to consistent, tested specifications.</p></div>
+        </div>
+
+        <div class="ind-tile">
+          <img src="assets/ind-power.jpg" alt="Power and utilities support">
+          <div class="ind-tile-copy"><h3>Power &amp; Utilities</h3><p>Supporting continuous, high-uptime operations.</p></div>
+        </div>
+
+        <div class="ind-tile">
+          <img src="assets/ind-mining.jpg" alt="Mining and heavy industry">
+          <div class="ind-tile-copy"><h3>Heavy Industry</h3><p>Built for heat, shock and sustained load.</p></div>
+        </div>
+
+        <div class="ind-tile">
+          <img src="assets/ind-marine.jpg" alt="Marine and port operations">
+          <div class="ind-tile-copy"><h3>Marine &amp; Port</h3><p>Dependable in demanding, exposed environments.</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="quote" id="quote">
+    <div class="wrap">
+      <div>
+        <h2>Want to work with East Oil?</h2>
+        <p>Talk to our team about your equipment and operating conditions.</p>
+      </div>
+      <a class="btn" href="contact.html">Contact Us</a>
+    </div>
+  </div>
+
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="footer-logo" href="index.html" aria-label="East Oil home"><img src="assets/logo-footer.png" alt="East Oil"></a>
+        <p>Performance lubricants engineered to protect equipment and reduce downtime.</p>
+      </div>
+      <div><h4>Products</h4><a>Engine Oils</a><a>Hydraulic Fluids</a><a>Gear Oils</a><a>Greases</a></div>
+      <div><h4>Company</h4><a href="about.html">About East Oil</a><a href="industries.html">Industries</a><a>Distributors</a><a href="contact.html">Contact</a></div>
+      <div><h4>Support</h4><a>Technical Data</a><a>Request a Quote</a><a>Privacy</a><a>Terms</a></div>
+    </div>
+    <div class="copyright"><span>© 2026 East Oil Pte Ltd</span><span>Singapore</span></div>
+  </div>
+</footer>
+
+</body></html>
